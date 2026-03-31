@@ -1,0 +1,21 @@
+.{
+    .name = .redis_cli,
+    .version = "7.4.8",
+    .fingerprint = 0x6afe6a830289f752,
+    .minimum_zig_version = "0.15.0",
+    .dependencies = .{
+        .redis = .{
+            .url = "https://github.com/redis/redis/archive/refs/tags/7.4.8.tar.gz",
+            .hash = "N-V-__8AAJE49gCOK-0ABmcv2YlEk5t4vkuIs0Z7pZ0Ao7gH",
+        },
+        .openssl = .{
+            .path = "openssl",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "openssl",
+        "redis_config",
+    },
+}
